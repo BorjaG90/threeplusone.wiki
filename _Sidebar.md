@@ -18,7 +18,7 @@ Conclusiones
 
 ***
 ## Anexos
-Plan de Proyecto
+[Plan de Proyecto](https://github.com/BorjaG90/threeplusone/wiki/Plan-de-Proyecto-Software)
 
 Especificación de Requisitos
 
