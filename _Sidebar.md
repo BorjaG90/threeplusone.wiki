@@ -17,7 +17,7 @@ Conclusiones
 
 
 ***
-# Anexos
+## Anexos
 Plan de Proyecto
 
 Especificación de Requisitos
