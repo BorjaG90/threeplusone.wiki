@@ -1,9 +1,9 @@
 # Documentación
-Resumen
+[Resumen](https://github.com/BorjaG90/threeplusone/wiki/Resumen)
 
-Introducción
+[Introducción](https://github.com/BorjaG90/threeplusone/wiki/Introducción)
 
-Objetivos del proyecto
+[Objetivos del proyecto](https://github.com/BorjaG90/threeplusone/wiki/Objetivos-del-Proyecto)
 
 Conceptos teóricos
 
