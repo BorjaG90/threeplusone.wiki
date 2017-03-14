@@ -1,4 +1,4 @@
-#Plan de proyecto software
+# Plan de proyecto software
 ## Introducción
 ## Planificación temporal
 ### Sprint 0 (02/02/2017-16/02/2017)
