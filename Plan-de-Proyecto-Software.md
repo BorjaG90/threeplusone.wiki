@@ -12,4 +12,10 @@ En este sprint se realiza el primer prototipado de la aplicación y se presentan
 
 En el apartado de aprendizaje se consiguen resolver problemas varios sobre el funcionamiento Relacional del framework de persistencia y relacionados con el propio lenguaje
 ### Sprint 2( 24/02/2017-02/03/2017)
+En este sprint se continua con el modelado Entidad-Relacion y con el modelado Relacional, se cuenta con la ayuda del doctorando por la Universidad de León Miguel Aranzana Juarros que nos clarifica y expone conceptos sobre ejercicios y su area de influencia y aplicabilidad, para reflejar luego con mayor detalle y en mayor amplitud toda la gama de ejercicios y entrenamientos posibles que un usuario quiera incluir
+### Sprint 3 (11/03/2017-16/03/2017)
+En este sprint se ultiman los modelos Entidad-Relacion y Relacional, simplificandolos lo máximo posible sin perder flexibilidad
+
+Tambien se añaden tests al proyecto de aprendizaje, con lo cual se da por cerrada la tarea de Aprendizaje, habiendo realizado una aproximacion a la mayoría de aspectos a tocar en el proyecto final
+### Sprint 4 (17/03/2017-24/03/2017)
 
