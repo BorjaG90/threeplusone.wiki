@@ -20,3 +20,6 @@ También se añaden tests al proyecto de aprendizaje, con lo cual se da por cerr
 ### Sprint 4 (17/03/2017-24/03/2017)
 Comienzo con el desarrollo de las interfaces de gestión básica de las diferentes entidades, realizando las funciones básicas (Añadir, Modificar, Borrar y Mostrar)
 ### Sprint 5 (25/03/2017-31/03/2017)
+Se continua con el desarrollo de las interfaces de gestión básica
+### Sprint 6 (1/04/2017-7/04/2017)
+Por limitaciones del framework de persistencia Slick, se modifica la estructura de la BD, añadiendo tablas intermedias reduciendo el número de claves foráneas en cada tabla y se modifica la identificación de tablas que tenían relación en identificación
