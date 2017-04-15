@@ -5,15 +5,15 @@
 
 [Objetivos del proyecto](https://github.com/BorjaG90/threeplusone/wiki/Objetivos-del-Proyecto)
 
-Conceptos teóricos
+[Conceptos teóricos](https://github.com/BorjaG90/threeplusone/wiki/Conceptos-Te%C3%B3ricos)
 
-Técnicas y Herramientas
+[Técnicas y Herramientas](https://github.com/BorjaG90/threeplusone/wiki/T%C3%A9cnicas-y-Herramientas)
 
-Aspectos Relevantes
+[Aspectos Relevantes](https://github.com/BorjaG90/threeplusone/wiki/Aspectos-Relevantes)
 
-Trabajos Relacionados
+[Trabajos Relacionados](https://github.com/BorjaG90/threeplusone/wiki/Trabajos-Relacionados)
 
-Conclusiones
+[Conclusiones](https://github.com/BorjaG90/threeplusone/wiki/Conclusiones)
 
 
 ***
