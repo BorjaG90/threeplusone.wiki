@@ -20,6 +20,6 @@ Conclusiones
 ## Anexos
 [Plan de Proyecto](https://github.com/BorjaG90/threeplusone/wiki/Plan-de-Proyecto-Software)
 
-Especificación de Requisitos
+[Especificación de Requisitos](https://github.com/BorjaG90/threeplusone/wiki/Especificaci%C3%B3n-de-Requisitos)
 
 Especificación de Diseño
