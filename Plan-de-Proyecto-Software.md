@@ -23,3 +23,4 @@ Comienzo con el desarrollo de las interfaces de gestión básica de las diferent
 Se continua con el desarrollo de las interfaces de gestión básica
 ### Sprint 6 (1/04/2017-7/04/2017)
 Por limitaciones del framework de persistencia Slick, se modifica la estructura de la BD, añadiendo tablas intermedias reduciendo el número de claves foráneas en cada tabla y se modifica la identificación de tablas que tenían relación en identificación
+### Sprint 7 (8/04/2017-21/04/2017)
