@@ -9,8 +9,18 @@ En una rápida investigación en internet se descubre que el diseñador del leng
 ### Uso del framework Play Scala
 En un primer momento se busco usar el framework de desarrollo web en Scala más amigable y con mayor documentación y ejemplos disponibles, en un inicio se decidio por Lift, pero al sufrir ciertos problemas de compatibilidad con el framework de persistencia Slick se decide usar Play Scala el cual tiene una relación mas reconocida con Slick, esto se observa en el hecho de que la documentación oficial de Play Scala contiene páginas especificas que documentan el uso efectivo de Play Scala con Slick Ej. (https://www.playframework.com/documentation/2.5.x/PlaySlickMigrationGuide#toolbar)
 ### Versión de Scala y frameworks
-Se decide usar las última versión estables de Scala y del resto de elementos y frameworks utilizados 
-## Metodologías
-## Desarrollo
+Se decide usar las última versión estables de Scala y del resto de elementos y frameworks utilizados, al momento de empezar con el proyecto salia, uno o dos meses antes, la última versión estable del lenguaje, que incluía muchos cambios respecto a la anterior, de manera que el código que podría usarse como ejemplo en caso de encontrar algún obstáculo de difícil resolución escaseaba, lo cual supuso un tiempo bastante considerable de ensayo y error en ciertas operaciones de uso frecuente.
+Otro de los problemas encontrados surgía a la hora de seguir trazas de errores ocurridos.
+Uno de estos sucedía al intentar mostrar el mensaje de un error recogido, gracias a la comunidad de StackOverflow se descubre que en la librería de Google, más concretamente en el caso que nos ocupa, la clase com.google.inject.Inject el mensaje lanzado por la excepción de la misma era nulo en vez de una cadena vacía, por lo que daba un fallo al llamar a ex.GetMessage
+Ejemplo:
+ case ex: TimeoutException =>
+        Logger.error("Error editando una categoría")
+        InternalServerError(ex.getMessage)
+    } 
+Otro caso, es el error que surge al intentar obtener de un Option un elemento que es None, debido a la manera en la que funcionan los Futures y los Threads en Scala, la excepción que saltaba era un NoSuchELementException sin ningún tipo de información de donde sucede, por lo que encontrar al causante de esta excepción es una tarea a ciegas
+En cuanto al framework de Slick, varias son las restricciones que impone sin vistas a ser arregladas en un futuro próximo, como es el hecho, por ejemplo, de limitar la capacidad de mapeo de una tabla a 22 campos, es decir, sólo es capaz de manejar tablas con 22 columnas o menos, esto provocó que hubiese que aumentar la complejidad de la estructura de la Base de Datos.
+Otra restricción surgía al recuperar en mapeos, valores de tablas relacionadas, mediante metodos del framework en el mapeo de tabla de los modelos que usaban las claves foráneas, estos metodos se restringian a 2 claves foráneas por mapeo, por lo que la solución por la que se opto fue por la de encadenar múltiples joins que recuperasen la información necesaria a donde no llegase el mapeo de las clases del modelo que extienden de Table.
 ## Testing
+Uno de los problemas que surgian a la hora de testear era que por defecto las consultas realizadas por ScalaTest cerraban la conexión a la base de datos cuando terminaban de ejecutarse, por lo que despues de investigar se consiguio forzar a usar una instancia unica de conexión a la base de datos que no se cerraba extendiendo las clases de tests con OneAppPerSuite, esto nos obligó a cambiar la forma de testear y las funcionalidades que perdiamos de cualquier otra manera de testeo eran totalmente desechables y despreciables para el correcto testeo del funcionamiento de nuestra aplicación asi que la decisión fue un completo éxito.
 ## Documentación
+Para la documentación se decidió usar Markdown como formato de la misma y usar así las Wikis que ofrece el repositorio de GitHub
