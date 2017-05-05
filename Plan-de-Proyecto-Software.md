@@ -27,5 +27,6 @@ Por limitaciones del framework de persistencia Slick, se modifica la estructura 
 Se termina el desarrollo de las páginas de gestión básica de Ejercicios, Series y Registros de manera simple
 ### Sprint 8(22/04/2017-26/04/2017)
 Se avanza en la documentación y en la wiki en paralelo
+Se modifican los estilos de la página
 ### Sprint 9(27/04/2017-10/05/2017)
 Se comienza el formulario gráfico de entrada del ejercicio de lanzamiento
