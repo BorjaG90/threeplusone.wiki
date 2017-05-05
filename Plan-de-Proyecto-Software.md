@@ -24,3 +24,8 @@ Se continua con el desarrollo de las interfaces de gestión básica
 ### Sprint 6 (1/04/2017-7/04/2017)
 Por limitaciones del framework de persistencia Slick, se modifica la estructura de la BD, añadiendo tablas intermedias reduciendo el número de claves foráneas en cada tabla y se modifica la identificación de tablas que tenían relación en identificación
 ### Sprint 7 (8/04/2017-21/04/2017)
+Se termina el desarrollo de las páginas de gestión básica de Ejercicios, Series y Registros de manera simple
+### Sprint 8(22/04/2017-26/04/2017)
+Se avanza en la documentación y en la wiki en paralelo
+### Sprint 9(27/04/2017-10/05/2017)
+Se comienza el formulario gráfico de entrada del ejercicio de lanzamiento
