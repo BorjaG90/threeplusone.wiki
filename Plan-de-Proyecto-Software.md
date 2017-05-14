@@ -29,4 +29,10 @@ Se termina el desarrollo de las páginas de gestión básica de Ejercicios, Seri
 Se avanza en la documentación y en la wiki en paralelo
 Se modifican los estilos de la página
 ### Sprint 9(27/04/2017-10/05/2017)
-Se comienza el formulario gráfico de entrada del ejercicio de lanzamiento
+Se realiza el formulario gráfico de entrada del ejercicio de lanzamiento o "ShotChart"
+Se añaden filtros de claves foráneas en Partidos
+Se elimina Number de la tabla Player y se añade en Contracts, se modifican todos los formularios asociados
+### Sprint 10(11/05/2017-18/05/2017)
+Se añaden los ids de Competition y Group a Inscriptions para facilitar filtrados y busquedas y se modifican los formularios asociados
+Se detecta un error general en campos vacíos que pueden ser nulos, se modifican Controladores y DAOs, de manera que estos campos sean listados dinámicamente y no enviados por el controlador, reduciendo el tiempo de carga y evitando errores en la visualización
+Añadido filtrado por claves foraneas de Inscriptions
