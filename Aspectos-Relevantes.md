@@ -24,3 +24,15 @@ Otra restricción surgía al recuperar en mapeos, valores de tablas relacionadas
 Uno de los problemas que surgian a la hora de testear era que por defecto las consultas realizadas por ScalaTest cerraban la conexión a la base de datos cuando terminaban de ejecutarse, por lo que despues de investigar se consiguio forzar a usar una instancia unica de conexión a la base de datos que no se cerraba extendiendo las clases de tests con OneAppPerSuite, esto nos obligó a cambiar la forma de testear y las funcionalidades que perdiamos de cualquier otra manera de testeo eran totalmente desechables y despreciables para el correcto testeo del funcionamiento de nuestra aplicación asi que la decisión fue un completo éxito.
 ## Documentación
 Para la documentación se decidió usar Markdown como formato de la misma y usar así las Wikis que ofrece el repositorio de GitHub
+## Decisiones en la lógica de negocio
+### Planificación
+El planteamiento de la lógica de negocio en la parte de entrenamientos, tiene su base en la aplicación de varios de los conceptos teóricos mencionados en dicho apartado.
+Partiendo del punto de que la carga y todo lo que tiene que ver con ella es uno de los conceptos mas importantes, toda decisión tomada es consecuente con esta base.
+La entrada de la variable Intensidad a esta ecuación supone que para el correcto desempeño y evolución del rendimiento de un atleta, el uso del tiempo es vital y para reflejarlo en la aplicación se decidió por seguir una estructura de Plan, Sesión y Serie, siendo una Serie un Ejercicio con uno o varios Volúmenes asociados y las Sesiones y los Planes suponen la organización temporal de estos elementos.
+ Lo que se intenta es que el resultado sea la fácil comprensión y visualización de la carga, su intensidad y distribución a lo largo del periodo de tiempo estipulado.
+Otro de los conceptos importantes a este efecto es la inclusión de periodos de recuperación entre acciones deportivas, lo cuál se resolvió con la posibilidad de incluirlo en la aplicación como una Marca más o en las notas asociadas a la Serie, al Volumen o a la Marca, a discreción del usuario final.
+### Factores de Rendimiento
+Para intentar reflejar la información que representa este concepto, la decisión tomada fue la de aportar la mayor cantidad de información sobre el Ejercicio a realizar y de la manera más flexible posible.
+Para ello se asociaron al Ejercicio las entidades de Entorno, Categoría y Tipo complementando todo ello con sus campos de Notas y/o Descripción.
+En el caso del Entorno se engloban dentro del concepto de factores técnico-materiales, de los cuales, en principio, sólo nos interesa reflejar el de los complejos de actividades de entrenamiento y competición.
+En los casos de Categoría y Tipo se decidió crear estas dos entidades para reflejar de manera flexible factores fenotípicos (como los distintos grados de proceso competitivo entre otros) así como otros factores o elementos añadibles a discreción del usuario final. 
