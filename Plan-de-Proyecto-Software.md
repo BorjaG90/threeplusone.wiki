@@ -33,6 +33,8 @@ Se realiza el formulario gráfico de entrada del ejercicio de lanzamiento o "Sho
 Se añaden filtros de claves foráneas en Partidos
 Se elimina Number de la tabla Player y se añade en Contracts, se modifican todos los formularios asociados
 ### Sprint 10(11/05/2017-18/05/2017)
-Se añaden los ids de Competition y Group a Inscriptions para facilitar filtrados y busquedas y se modifican los formularios asociados
+Se añaden los ids de Competition y Group a Inscriptions en la BD para facilitar filtrados y búsquedas y se modifican los formularios asociados
 Se detecta un error general en campos vacíos que pueden ser nulos, se modifican Controladores y DAOs, de manera que estos campos sean listados dinámicamente y no enviados por el controlador, reduciendo el tiempo de carga y evitando errores en la visualización
-Añadido filtrado por claves foraneas de Inscriptions
+Añadido filtrado por claves foráneas de Inscriptions
+## Sprint 11(19/05/2017-24/05/2017)
+Se crean las páginas de visualización de Competiciones, Equipos y Partidos que muestran estadísticas agrupadas de cada elemento y elementos relacionados de una manera mas ordenada.
