@@ -23,3 +23,5 @@
 [Especificación de Requisitos](https://github.com/BorjaG90/threeplusone/wiki/Especificaci%C3%B3n-de-Requisitos)
 
 Especificación de Diseño
+
+[Manual del Programador](https://github.com/BorjaG90/threeplusone/wiki/Manual-del-Programador)
