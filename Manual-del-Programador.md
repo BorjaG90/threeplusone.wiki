@@ -1,4 +1,4 @@
-# MANUAL DEL PROGRAMADOR
+# Manual del Programador
 En este anexo se describe la documentación técnica de programación, que incluye instalación del entorno de desarrollo, estructura de la aplicación, obtención, configuración, compilación y ejecución
 ## Estructura de Directorios
 - / - Directorio raíz de la aplicación que contiene el fichero README y el fichero build.sbt que indica las dependencias y configuraciones necesarias para compilar el proyecto
