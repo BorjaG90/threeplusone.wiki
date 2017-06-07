@@ -38,3 +38,8 @@ Se detecta un error general en campos vacíos que pueden ser nulos, se modifican
 Añadido filtrado por claves foráneas de Inscriptions
 ## Sprint 11(19/05/2017-24/05/2017)
 Se crean las páginas de visualización de Competiciones, Equipos y Partidos que muestran estadísticas agrupadas de cada elemento y elementos relacionados de una manera mas ordenada.
+## Sprint 12(25/05/2017-01/06/2017)
+Se da un impulso a la documentación y se realizan enlaces a la visualización de partidos y modificación de estilos, tambien se añaden restricciones a los campos de tipo fecha.
+## Sprint 13(02/06/2017-08/06/2017)
+Se añaden sesiones a la aplicación, de manera que redirige a la página de Login si no se ha ingresado previamente en la misma, se terminan las restricciones de campos de tipo númerico y restricciones sobre el formulario de lanzamiento de tiro.
+Se continua con la documentación.
