@@ -1,3 +1,0 @@
-# Trabajos Relacionados
-## Atrículos
-## Proyectos
