@@ -10,7 +10,7 @@ A continuación, se detallan los diferentes objetivos que han motivado la realiz
 - Desarrollar una web app accesible desde multiples soportes
 - Aplicar el modelo Vista-Controlador en el desarrollo de una aplicación
 - Usar Git como sistema de control de versiones distribuido junto con la plataforma GitHub.
-- Realizar test unitarios, de integración y de interfaz.
+- Aprender el lenguaje de programación Scala y frameworks de este lenguaje, como Play Scala o Slick.
 - Aplicar la metodología ágil Scrum en el desarrollo de software.
 - Utilizar ZenHub como herramienta de gestión de proyectos.
 
