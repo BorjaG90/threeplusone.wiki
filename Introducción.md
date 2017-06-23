@@ -23,5 +23,3 @@ Junto a la memoria se proporcionan los siguientes anexos:
 - Especificación de diseño: se describe la fase de diseño; el ámbito del software, el diseño de datos, el diseño procedimental y el diseño arquitectónico.
 - Manual del programador: recoge los aspectos más relevantes relacionados con el código fuente (estructura, compilación, instalación, ejecución, pruebas, etc.).
 - Manual de usuario: guía de usuario para el correcto manejo de la aplicación.
-
-## Materiales adjuntos
