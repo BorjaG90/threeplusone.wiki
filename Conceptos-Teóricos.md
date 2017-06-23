@@ -6,7 +6,7 @@ El entrenamiento es un proceso sistemático dirigido al perfeccionamiento deport
 En la evolución del entrenamiento, una parte importante es la aplicación de cargas al deportista y la fatiga producida por estas.
 Tras un periodo de recuperación, se produce una adaptación y una mejora del rendimiento.
 Este es uno de los conceptos clave del apartado de Entrenamientos de nuestro proyecto, pues las diferentes opciones ofrecidas al usuario corresponden a conceptos englobados en este y detalladas a continuación.
-[El entrenamiento como causa de la cadena biológica, según Zintl (1991)](https://raw.githubusercontent.com/BorjaG90/threeplusone/master/docs/memoria/1.png)
+[!El entrenamiento como causa de la cadena biológica, según Zintl (1991)](https://raw.githubusercontent.com/BorjaG90/threeplusone/master/docs/memoria/1.png)
 ## Rendimiento deportivo
 Es la unidad entre la ejecución y el resultado de una sucesión de acciones deportivas, medibles y valorables en base a normas precisas y socialmente estables.
 El rendimiento deportivo es el objeto final de nuestro proyecto, incidir en la evolución del mismo en el individuo que es usuario u objeto de la aplicación.
